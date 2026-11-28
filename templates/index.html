@@ -1,0 +1,291 @@
+{% extends "base.html" %}
+{% block title %}Portfolio - Efekan Yolcu{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="py-5 px-3">
+    <div class="row align-items-center g-5">
+        <div class="col-lg-6 col-12 order-2 order-lg-1">
+            <div class="fade-in" style="opacity: 0; transform: translateY(20px);">
+                <h1 class="display-4 fw-bold mb-3">
+                    Merhaba, Ben <span class="text-gradient">Efekan Yolcu</span>
+                </h1>
+                <p class="lead text-muted mb-4" style="font-size: 1.15rem;">
+                    Yazılım Geliştirici & Problem Çözücü
+                </p>
+                <p class="mb-4 text-muted">
+                    Modern web uygulamaları geliştiriyorum. Python, Flask, JavaScript ve çok daha fazlası.
+                    Görev takip sistemleri, kişisel projeler ve iş düzeyindeki çözümler tasarlıyorum.
+                </p>
+                <div class="d-flex gap-3">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="bi bi-graph-up"></i> Projelerim
+                    </a>
+                    <a href="#contact" class="btn btn-outline-primary">
+                        <i class="bi bi-envelope"></i> İletişim
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-6 col-12 order-1 order-lg-2">
+            <div class="fade-in text-center" style="opacity: 0; transform: translateY(20px);">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face&auto=format&q=80"
+                     alt="Profil Fotoğrafı" class="avatar mx-auto">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="py-5 px-3 bg-gradient-light">
+    <div class="container">
+        <div class="row g-4 fade-in" style="opacity: 0; transform: translateY(20px);">
+            <div class="col-md-3 col-6">
+                <div class="text-center">
+                    <div class="stat-number">5+</div>
+                    <div class="stat-label">Yıllık Deneyim</div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="text-center">
+                        <div class="stat-number">3+</div>
+                        <div class="stat-label">Tamamlanmış Proje</div>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="text-center">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label">Tamamlanmış Proje</div>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="text-center">
+                    <div class="stat-number">5</div>
+                    <div class="stat-label">Programlama Dili</div>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="text-center">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Memnuniyet Oranı</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="py-5 px-3">
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-5 col-12">
+                <div class="fade-in" style="opacity: 0; transform: translateY(20px);">
+                    <div class="card border-0 h-100">
+                        <div class="card-body p-4">
+                            <h2 class="card-title mb-4">Hakkımda</h2>
+                            <p class="text-muted mb-3">
+                                Merhaba! Ben Efekan Yolcu, deneyimli bir yazılım geliştiricisiyim. Web teknolojileri
+                                ve kullanıcı deneyimi üzerine çalışıyorum. Modern, ölçeklenebilir ve sürdürülebilir
+                                çözümler yaratmaya odaklanıyorum.
+                            </p>
+                            <p class="text-muted mb-4">
+                                Özellikle Python, Flask ve modern JavaScript çerçeveleriyle web uygulamaları geliştiriyorum.
+                                Görev yönetim sistemleri, kişisel takvim uygulamaları ve veri analizi araçları
+                                üzerinde uzmanım.
+                            </p>
+                            <a href="https://github.com/EfekanYolcu0" target="_blank" class="btn btn-outline-primary btn-sm">
+                                <i class="bi bi-github me-2"></i>GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-7 col-12">
+                <div class="fade-in" style="opacity: 0; transform: translateY(20px);">
+                    <h2 class="mb-4">Uzmanlık Alanlarım</h2>
+                    <div class="row g-3">
+                        <div class="col-12">
+                            <div class="card border-primary">
+                                <div class="card-body">
+                                    <h5 class="card-title mb-3">Web Geliştirme</h5>
+                                    <p class="text-muted mb-0">
+                                        Flask, Django, FastAPI, HTML/CSS, Bootstrap 5, JavaScript ve modern
+                                        frontend teknolojileri.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-12">
+                            <div class="card border-success">
+                                <div class="card-body">
+                                    <h5 class="card-title mb-3">Veritabanı Tasarımı</h5>
+                                    <p class="text-muted mb-0">
+                                        SQLite, PostgreSQL, MySQL, veri modelleme ve optimizasyon.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-12">
+                            <div class="card border-info">
+                                <div class="card-body">
+                                    <h5 class="card-title mb-3">Algorithm & Logic</h5>
+                                    <p class="text-muted mb-0">
+                                        Problem çözme, algoritma tasarımı, veri yapıları.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="py-5 px-3">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title mb-3">Projelerim</h2>
+            <p class="text-muted mb-0">İşe alıcılar için hazırladığım projeler</p>
+        </div>
+
+        <div class="row g-4">
+            {% for project in projects %}
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="project-card fade-in h-100">
+                    <div class="project-image">
+                        <i class="bi {% if project.status == 'tamamlanmis' %}bi-patch-check{% else %}bi-clock{% endif %}"
+                           style="font-size: 3rem;"></i>
+                    </div>
+                    <div class="card-body p-4">
+                        <span class="badge {% if project.status == 'tamamlanmis' %}badge-completed{% else %}badge-active{% endif %}">
+                            {{ project.status }}
+                        </span>
+                        <h3 class="card-title mt-3 mb-3">{{ project.title }}</h3>
+                        <p class="text-muted mb-4" style="font-size: 0.95rem;">
+                            {{ project.description }}
+                        </p>
+                        <div class="mb-4">
+                            <div class="mb-2"><strong>Teknolojiler:</strong></div>
+                            <div class="d-flex flex-wrap gap-2">
+                                {% for tech in project.tech %}
+                                <span class="tech-badge">{{ tech }}</span>
+                                {% endfor %}
+                            </div>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <a href="{{ project.github }}" target="_blank" class="btn btn-sm btn-outline-primary">
+                                <i class="bi bi-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-5 px-3 bg-gradient-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title mb-3">İletişim</h2>
+            <p class="text-muted mb-0">Benimle iletişime geçmek ister misiniz?</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-6 col-12">
+                <div class="fade-in" style="opacity: 0; transform: translateY(20px);">
+                    <div class="card border-0">
+                        <div class="card-body p-4">
+                            <h3 class="mb-4">Sosyal Medya & Bağlantılar</h3>
+                            <div class="row g-3">
+                                <div class="col-12">
+                                    <div class="contact-item">
+                                        <div class="contact-icon">
+                                            <i class="bi bi-envelope"></i>
+                                        </div>
+                                        <div>
+                                            <strong>Email</strong>
+                                            <br><small class="text-muted">yolcuefekan@gmail.com</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="contact-item">
+                                        <div class="contact-icon">
+                                            <i class="bi bi-github"></i>
+                                        </div>
+                                        <div>
+                                            <strong>GitHub</strong>
+                                            <br><small class="text-muted">github.com/EfekanYolcu0</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="contact-item">
+                                        <div class="contact-icon">
+                                            <i class="bi bi-linkedin"></i>
+                                        </div>
+                                        <div>
+                                            <strong>LinkedIn</strong>
+                                            <br><small class="text-muted">linkedin.com/in/efekanyolcu</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6 col-12">
+                <div class="fade-in" style="opacity: 0; transform: translateY(20px);">
+                    <div class="card border-0">
+                        <div class="card-body p-4">
+                            <h3 class="mb-4">Portfolio Linkleri</h3>
+                            <div class="d-grid gap-3">
+                                <a href="https://github.com/EfekanYolcu0/portfolio-tracker" target="_blank" class="btn btn-outline-primary">
+                                    <i class="bi bi-github me-2"></i>
+                                    Görev Takip Projesi
+                                </a>
+                                <a href="https://bionluk.com/efekanyolcu" target="_blank" class="btn btn-outline-primary">
+                                    <i class="bi bi-globe me-2"></i>
+                                    Bionluk.com
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-4 px-3 text-center bg-white border-top">
+    <div class="fade-in" style="opacity: 0; transform: translateY(20px);">
+        <p class="text-muted mb-2">
+            &copy; 2026 Bionluk. Tüm hakları saklıdır.
+        </p>
+        <div class="d-flex justify-content-center gap-3">
+            <a href="#" class="social-icon">
+                <i class="bi bi-envelope"></i>
+            </a>
+            <a href="https://github.com/EfekanYolcu0" target="_blank" class="social-icon">
+                <i class="bi bi-github"></i>
+            </a>
+            <a href="https://linkedin.com/in/efekanyolcu" target="_blank" class="social-icon">
+                <i class="bi bi-linkedin"></i>
+            </a>
+            <a href="https://www.r10.net/profil/216287-flack.html" target="_blank" class="social-icon">
+                <i class="bi bi-globe"></i>
+            </a>
+        </div>
+        <p class="mt-3 text-muted" style="font-size: 0.85rem;">
+            Made with <span style="color: #e11d48;">❤️</span> by Bionluk
+        </p>
+    </div>
+</footer>
+{% endblock %}
